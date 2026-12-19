@@ -38,4 +38,19 @@ Email Me 👉 ✉️ **abdisaabu274@gmail.com** For Collaboration/Project or Any
 ---
 [![](https://komarev.com/ghpvc/?username=abdisaabu274-sys&icon=0&color=0)](https://visitcount.itsvg.in)
 
+🌐 let's connect
+
+<p align="left">
+  <a href="https://github.com/abdisaabu274-sys">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://t.me/thenooneaz">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+</p>---
+
+<p align="center">
+  💫 CURIOUS ABOUT THE CHANGING WORLD 🌐
+</p>
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
