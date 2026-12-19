@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Abdisa Abu
-A passionate Software Engineer
+A passionate Software Engineering Student| Web-developer| Always Leraning
 
 Email Me 👉 ✉️ **abdisaabu274@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 - 🌱 **I’m currently learning:** react.js ,node.js, express.js
