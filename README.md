@@ -24,6 +24,11 @@ Email Me 👉 ✉️ **abdisaabu274@gmail.com** For Collaboration/Project or Any
 ![](https://streak-stats.demolab.com/?user=abdisaabu274-sys&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdisaabu274-sys&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
+<p align="center">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdisaabu274-sys&layout=compact&theme=tokyonight&hide_border=true&v=2" alt="Most Used Languages" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=abdisaabu274-sys&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+</p>---
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
